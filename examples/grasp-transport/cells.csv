@@ -1,0 +1,13 @@
+policy,case,clean,payload,angle_deg,force_n,onset,episodes,triggered,untriggered,trigger_rate,success_count,success_rate,workspace_exit_count,workspace_exit_rate,early_loss_count,early_loss_n,early_loss_rate,first_loss_ms_p50,event_step_p50,event_tick_p50,event_height_m_p50,steps_p50,steps_p95,peak_normal_force_n_count,peak_normal_force_n_p50,peak_normal_force_n_p95
+guard-gripper,cube-clean,True,cube,,,,16,0,0,,16,1.0,0,0.0,0,0,,,,,,26.0,32.0,16,27.88423442840576,34.342108726501465
+guard-gripper,cube-transport-+90deg-18N,False,cube,90.0,18.0,transport,16,16,0,1.0,9,0.5625,6,0.375,7,16,0.4375,10.0,20.0,96.0,0.14199437201023102,26.0,49.0,16,30.3129940032959,34.342108726501465
+guard-gripper,cube-transport--90deg-18N,False,cube,-90.0,18.0,transport,16,16,0,1.0,15,0.9375,1,0.0625,2,16,0.125,20.0,20.0,96.0,0.14199437201023102,26.5,32.0,16,28.966609954833984,34.60151767730713
+grasp-centered,cube-clean,True,cube,,,,16,0,0,,16,1.0,0,0.0,0,0,,,,,,26.5,32.0,16,27.884194374084473,34.341047286987305
+grasp-centered,cube-transport-+90deg-18N,False,cube,90.0,18.0,transport,16,16,0,1.0,9,0.5625,6,0.375,7,16,0.4375,10.0,20.0,96.0,0.14299023896455765,26.0,49.0,16,30.31295680999756,34.341047286987305
+grasp-centered,cube-transport--90deg-18N,False,cube,-90.0,18.0,transport,16,16,0,1.0,15,0.9375,1,0.0625,2,16,0.125,20.0,20.0,96.0,0.14299023896455765,27.0,32.0,16,29.268166542053223,35.485599517822266
+grasp-slow,cube-clean,True,cube,,,,16,0,0,,16,1.0,0,0.0,0,0,,,,,,29.0,35.0,16,27.892669677734375,34.18628215789795
+grasp-slow,cube-transport-+90deg-18N,False,cube,90.0,18.0,transport,16,16,0,1.0,11,0.6875,4,0.25,6,16,0.375,10.0,23.0,111.0,0.14168548583984375,29.0,72.25,16,30.44615077972412,34.18628215789795
+grasp-slow,cube-transport--90deg-18N,False,cube,-90.0,18.0,transport,16,16,0,1.0,15,0.9375,1,0.0625,1,16,0.0625,20.0,23.0,111.0,0.14168548583984375,29.5,35.0,16,29.48015594482422,34.56493854522705
+grasp-centered-slow,cube-clean,True,cube,,,,16,0,0,,16,1.0,0,0.0,0,0,,,,,,29.0,35.0,16,27.892301559448242,34.18732929229736
+grasp-centered-slow,cube-transport-+90deg-18N,False,cube,90.0,18.0,transport,16,16,0,1.0,11,0.6875,4,0.25,6,16,0.375,10.0,23.0,111.0,0.14201266318559647,29.0,74.5,16,30.446269035339355,34.18732929229736
+grasp-centered-slow,cube-transport--90deg-18N,False,cube,-90.0,18.0,transport,16,16,0,1.0,15,0.9375,1,0.0625,1,16,0.0625,20.0,23.0,111.0,0.14201266318559647,30.0,35.0,16,29.211037635803223,35.37657928466797

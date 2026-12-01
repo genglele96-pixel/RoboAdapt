@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "roboadapt"
+version = "0.1.0"
+description = "Matched-seed recovery evaluation on ManiSkill robot manipulation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+dependencies = ["mani_skill==3.0.1", "numpy>=1.22", "torch>=2.1"]
+
+[project.optional-dependencies]
+video = ["imageio[ffmpeg]>=2.28"]
+analysis = ["matplotlib>=3.7"]
+
+[project.scripts]
+roboadapt = "roboadapt.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

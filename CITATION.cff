@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: If you use RoboAdapt in research, please cite this software and the ManiSkill3 simulator.
+type: software
+title: "RoboAdapt: Runtime Disturbance and Recovery Experiments for Robot Manipulation"
+authors:
+  - name: RoboAdapt contributors
+version: 0.1.0
+license: Apache-2.0

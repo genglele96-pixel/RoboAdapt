@@ -1,0 +1,3 @@
+policy,scenario,severity,episodes,triggered,success_rate,triggered_success_rate,successes,triggered_successes,paired_count,paired_success_delta,paired_ci_low,paired_ci_high,paired_vs_clean_count,paired_vs_clean_delta,paired_vs_clean_ci_low,paired_vs_clean_ci_high,false_alarm_rate,post_event_alarm_rate,median_detection_delay,median_recovery_steps,median_regrasp_steps,median_steps,workspace_exit_rate,mean_action_effort,median_final_goal_error_m
+gated,ordered-combined,0.85,32,32,1.0,1.0,32,32,32,0.0,0.0,0.0,0,,,,0.0,0.03125,7,20.5,1,37.0,0.0,12.665452917572111,0.007058120099827647
+guard-gripper,ordered-combined,0.85,32,32,1.0,1.0,32,32,32,0.0,0.0,0.0,0,,,,0.0,0.03125,7,20.5,1,37.0,0.0,12.665452917572111,0.007058120099827647

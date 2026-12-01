@@ -1,0 +1,112 @@
+{
+  "ppo": {
+    "config": {
+      "policy": "ppo",
+      "seed": 42,
+      "steps": 16384,
+      "rollout_steps": 256,
+      "horizon": 100,
+      "device": "cpu",
+      "hidden_size": 64,
+      "learning_rate": 0.0003,
+      "epochs": 4,
+      "minibatch_size": 64,
+      "gamma": 0.99,
+      "gae_lambda": 0.95,
+      "clip_ratio": 0.2,
+      "entropy_coef": 0.005,
+      "value_coef": 0.5,
+      "max_grad_norm": 0.5,
+      "train_severity_min": 0.25,
+      "train_severity_max": 0.75
+    },
+    "summary": {
+      "policy": "ppo",
+      "seed": 42,
+      "steps": 16384,
+      "updates": 64,
+      "episodes_completed": 163,
+      "mean_episode_return": 4.991938200606149,
+      "active_steps": 16384,
+      "scenarios": {
+        "clean": {
+          "episodes": 41,
+          "successes": 0
+        },
+        "shift": {
+          "episodes": 41,
+          "successes": 0
+        },
+        "impulse": {
+          "episodes": 40,
+          "successes": 0
+        },
+        "delay": {
+          "episodes": 41,
+          "successes": 0
+        }
+      },
+      "last_update": {
+        "actor_loss": -0.010397286154329777,
+        "value_loss": 0.08632546570152044,
+        "entropy": 3.6425288915634155,
+        "actor_sample_fraction": 1.0
+      }
+    }
+  },
+  "residual": {
+    "config": {
+      "policy": "residual",
+      "seed": 42,
+      "steps": 16384,
+      "rollout_steps": 256,
+      "horizon": 100,
+      "device": "cpu",
+      "hidden_size": 64,
+      "learning_rate": 0.0003,
+      "epochs": 4,
+      "minibatch_size": 64,
+      "gamma": 0.99,
+      "gae_lambda": 0.95,
+      "clip_ratio": 0.2,
+      "entropy_coef": 0.005,
+      "value_coef": 0.5,
+      "max_grad_norm": 0.5,
+      "train_severity_min": 0.25,
+      "train_severity_max": 0.75
+    },
+    "summary": {
+      "policy": "residual",
+      "seed": 42,
+      "steps": 16384,
+      "updates": 64,
+      "episodes_completed": 541,
+      "mean_episode_return": 12.11513174521259,
+      "active_steps": 2352,
+      "scenarios": {
+        "clean": {
+          "episodes": 135,
+          "successes": 135
+        },
+        "shift": {
+          "episodes": 135,
+          "successes": 135
+        },
+        "impulse": {
+          "episodes": 136,
+          "successes": 136
+        },
+        "delay": {
+          "episodes": 135,
+          "successes": 135
+        }
+      },
+      "last_update": {
+        "actor_loss": -0.023124980130072297,
+        "value_loss": 0.2365945763885975,
+        "entropy": 2.783263048221325,
+        "actor_sample_fraction": 0.11328125
+      }
+    }
+  }
+}
